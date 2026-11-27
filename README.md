@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Shaban Faqar 👋
 
-<!--
-**ShabanFaqar/ShabanFaqar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BS Artificial Intelligence** (3rd Semester) at **National University of Technology (NUTECH)**  
+💡 Exploring programming fundamentals, object-oriented design, databases, and AI
 
-Here are some ideas to get you started:
+- **Languages & Core:** C++, Python, Java, HTML
+- **Databases:** MySQL
+- **Concepts:** Object-Oriented Programming (OOP), Problem Solving
+- **Currently Learning:** Data structures, deeper Python & database applications, and AI fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm Working On
+- **OOP & Programming Practice:** Building clean, modular programs in C++, Java, and Python
+- **Database Projects:** Designing relational schemas and writing SQL queries in MySQL
+- **Web Basics:** Structuring pages with HTML and connecting ideas to real-world use cases
+
+---
+
+### Connect With Me
+- **GitHub:** [github.com/ShabanFaqar](https://github.com/ShabanFaqar)
+- **LinkedIn / Portfolio / Email:** www.linkedin.com/in/shaban-faqar-63711b3a2
